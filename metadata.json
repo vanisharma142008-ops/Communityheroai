@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero AI",
+  "description": "Autonomous Hyperlocal Civic Intelligence Platform utilizing AI-powered vision, scouting, priority calculation, resolution workflows, and community engagement for modern cities.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
